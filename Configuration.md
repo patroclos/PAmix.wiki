@@ -1,6 +1,6 @@
 # About
-PAmix is configured using a file called pamix.conf inside your $XDG_CONFIG_HOME or $XDG_DATA_DIRS folders or their default value, should they not be set.  
-$XDG_CONFIG_HOME will be preferred over $XDG_DATA_DIRS.
+PAmix is configured using a file called pamix.conf inside your $XDG_CONFIG_HOME or $XDG_CONFIG_DIRS folders or their default value, should they not be set.  
+$XDG_CONFIG_HOME will be preferred over $XDG_CONFIG_DIRS.
 
 # Commands
 PAmix conf files support the following commands:  
